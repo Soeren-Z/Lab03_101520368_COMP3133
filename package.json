@@ -1,0 +1,21 @@
+{
+  "name": "lab3_restaurant_database",
+  "version": "0.0.0",
+  "description": "lab3_restaurant_database",
+  "main": "index.js",
+  "author": {
+    "name": ""
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "devDependencies": {
+    "eslint": "^8.21.0"
+  },
+  "eslintConfig": {},
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.6"
+  }
+}
